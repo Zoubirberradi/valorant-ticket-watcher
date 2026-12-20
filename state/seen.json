@@ -1,7 +1,7 @@
 {
   "sources": {
     "rito_news_en": {
-      "last_checked": "2026-12-20T20:44:08.857203+00:00",
+      "last_checked": "2026-12-20T23:52:51.925642+00:00",
       "seen_ids": [
         "9783785feb1d7607c1c65b25b4d4fbef8ff89353",
         "ff19cf7843a146c9d1ee41315af97bc8853d4ba6",
@@ -163,7 +163,7 @@
       ]
     },
     "search_general_vct_tickets": {
-      "last_checked": "2026-12-20T20:44:12.034262+00:00",
+      "last_checked": "2026-12-20T23:52:56.461985+00:00",
       "seen_ids": [
         "d889d1a4bd71517a41be039febf97b671d43f5ed",
         "d9a3fb3b6a3ac672c9655cff6ccf9548196e4312",
@@ -516,11 +516,21 @@
         "1b211cd505772618dc81318ae0a98ce662904851",
         "b35a3370898a170fe0e471c08896d45b4f9aa4bc",
         "2568f56e15472a44e9622a1792fa326fa8679bc1",
-        "97a763483a16586e765e3b34b57344b4abaa3a29"
+        "97a763483a16586e765e3b34b57344b4abaa3a29",
+        "eef9c7baf612bc62192c9f5503a47b68d733c96f",
+        "0424d61bd930bef2a8f26a5e662601b1de66c15b",
+        "ab6e4a51c02150ad409fa820a804c1450e7637ee",
+        "508645ffb93e5cc32346c4fd80017b1c09c8ae5e",
+        "b5377fc3d64506af4519fc5c8f8de4c3087e810b",
+        "8f0c9e535d44dadb9b29e69ee6acda62edd1920e",
+        "21ee6d6035befc3399b9b282ddf15428d9a49b43",
+        "b5a848c8dee1029d691d7107cf4a238dd3e0b4fd",
+        "6ff10181d054a368993c9ce315f317dcf882e143",
+        "484d610db1c3de833e5e3436f133b657901cbaa6"
       ]
     },
     "search_hangzhou": {
-      "last_checked": "2026-12-20T20:44:11.833702+00:00",
+      "last_checked": "2026-12-20T23:52:56.052081+00:00",
       "seen_ids": [
         "f5bb2f7554af35284af9f19b38776f729c007eb3",
         "c4d25f842aed47c7e718d6b196abd861a6472d4f",
@@ -1432,7 +1442,7 @@
       ]
     },
     "search_shanghai_champions": {
-      "last_checked": "2026-12-20T20:44:11.930862+00:00",
+      "last_checked": "2026-12-20T23:52:56.347778+00:00",
       "seen_ids": [
         "5f149f24009bbe80a804924b0d7e96787116ce6f",
         "03e167473059adbe8279bc1e0c8567c4e09c6980",
@@ -1767,7 +1777,7 @@
       ]
     },
     "valorantesports_news": {
-      "last_checked": "2026-12-20T20:44:09.283146+00:00",
+      "last_checked": "2026-12-20T23:52:52.419096+00:00",
       "seen_ids": [
         "bdeb2aabce8b85026d654a05249919317b374672",
         "d493b59dd267bfaa7c5b4bcde2083e46b72a4409",
@@ -1964,7 +1974,7 @@
       ]
     },
     "valorantesports_schedule": {
-      "last_checked": "2026-12-20T20:44:09.792398+00:00",
+      "last_checked": "2026-12-20T23:52:53.131358+00:00",
       "seen_ids": [
         "bdeb2aabce8b85026d654a05249919317b374672",
         "d493b59dd267bfaa7c5b4bcde2083e46b72a4409",
@@ -2086,7 +2096,7 @@
       ]
     },
     "valorantesports_vct_china": {
-      "last_checked": "2026-12-20T20:44:11.685111+00:00",
+      "last_checked": "2026-12-20T23:52:55.924928+00:00",
       "seen_ids": [
         "bdeb2aabce8b85026d654a05249919317b374672",
         "d493b59dd267bfaa7c5b4bcde2083e46b72a4409",
